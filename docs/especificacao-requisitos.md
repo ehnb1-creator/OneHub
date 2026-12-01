@@ -1,6 +1,6 @@
 # Especificação de Requisitos — OneHub
 
-A documentação foi dividida por categoria para facilitar a leitura e a manutenção. Consulte os documentos abaixo:
+## Documentos
 
 - [Requisitos Funcionais](requisitos-funcionais.md)
 - [Requisitos Não Funcionais](requisitos-nao-funcionais.md)
@@ -15,5 +15,3 @@ O OneHub é uma plataforma web de comércio local que aproxima consumidores e ve
 - **Requisitos Funcionais (RF):** descrevem as funcionalidades oferecidas pelo sistema.
 - **Requisitos Não Funcionais (RNF):** estabelecem critérios de qualidade, segurança, desempenho e compatibilidade.
 - **Histórias de Usuário (HU):** descrevem as necessidades dos usuários e seus critérios de aceitação, relacionadas aos requisitos funcionais.
-
-As prioridades representam uma proposta inicial para o escopo do OneHub e podem ser ajustadas pelo grupo durante a validação dos requisitos.
