@@ -28,7 +28,7 @@ Fortalecer a visibilidade do comércio local, oferecendo aos vendedores um espa�
 
 ## Escopo inicial
 
-O escopo inicial prioriza o cadastro de usuários, a apresentação de lojas e produtos, a pesquisa no catálogo e o contato entre consumidores e vendedores. As funcionalidades descritas representam a proposta do projeto e podem ser refinadas durante o desenvolvimento.
+O escopo inicial prioriza o cadastro de usuários, a apresentação de lojas e produtos, a pesquisa no catálogo e o contato entre consumidores e vendedores.
 
 ## Documentação
 
