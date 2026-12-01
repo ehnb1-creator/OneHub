@@ -2,9 +2,7 @@
 
 ## Visão geral
 
-Esta documentação apresenta os **8 requisitos não funcionais ativos** da especificação atual do OneHub, com metas de qualidade propostas e critérios verificáveis. Os identificadores são mantidos para preservar a rastreabilidade existente no artigo e nas issues. Os RNFs retirados do escopo não são parte desta especificação.
-
-> **Atenção:** os limites numéricos são metas de projeto ainda sujeitas à validação pela equipe e pelos serviços de infraestrutura utilizados. Um critério marcado em checklist exige evidência de teste.
+Este documento reúne os oito requisitos não funcionais ativos do OneHub, com suas descrições e critérios verificáveis.
 
 ## Requisitos ativos
 
@@ -23,8 +21,6 @@ Esta documentação apresenta os **8 requisitos não funcionais ativos** da espe
 
 ### RNF01 — Responsividade da interface
 
-**Tipo:** Requisito não funcional (meta de qualidade proposta para o MVP)
-
 ### Descrição verificável
 O sistema deve apresentar corretamente suas interfaces em dispositivos com largura de tela entre **360 e 1920 px**, sem ocultar informações essenciais e sem exigir rolagem horizontal para executar operações principais.
 
@@ -36,15 +32,11 @@ O sistema deve apresentar corretamente suas interfaces em dispositivos com largu
 
 **Requisitos funcionais relacionados:** RF01, RF03, RF05, RF06, RF07, RF08, RF09.
 
-> **Situação:** os parâmetros quantitativos são metas propostas na especificação acadêmica e precisam ser aprovados pela equipe e testados na infraestrutura real. Marcar os critérios apenas após evidência de teste.
-
 [Ver issue #11](https://github.com/ehnb1-creator/OneHub/issues/11)
 
 ---
 
 ### RNF02 — Segurança e controle de acesso
-
-**Tipo:** Requisito não funcional (meta de qualidade proposta para o MVP)
 
 ### Descrição verificável
 Todas as operações restritas devem exigir autenticação e autorização **no backend**, negando tentativas de usuários sem permissão, inclusive por chamadas diretas à API.
@@ -58,15 +50,11 @@ Todas as operações restritas devem exigir autenticação e autorização **no 
 
 **Requisitos funcionais relacionados:** RF01, RF02, RF03, RF04, RF05, RF09, RF10.
 
-> **Situação:** os parâmetros quantitativos são metas propostas na especificação acadêmica e precisam ser aprovados pela equipe e testados na infraestrutura real. Marcar os critérios apenas após evidência de teste.
-
 [Ver issue #12](https://github.com/ehnb1-creator/OneHub/issues/12)
 
 ---
 
 ### RNF04 — Tempo de resposta
-
-**Tipo:** Requisito não funcional (meta de qualidade proposta para o MVP)
 
 ### Descrição verificável
 Em pelo menos **95% das medições de cada operação**, o conteúdo principal do **catálogo** deve aparecer em até **3 s**, os resultados de **pesquisa** em até **2 s** e os **detalhes** em até **2,5 s**.
@@ -80,15 +68,11 @@ Em pelo menos **95% das medições de cada operação**, o conteúdo principal d
 
 **Requisitos funcionais relacionados:** RF02, RF04, RF05, RF06, RF07, RF08.
 
-> **Situação:** os parâmetros quantitativos são metas propostas na especificação acadêmica e precisam ser aprovados pela equipe e testados na infraestrutura real. Marcar os critérios apenas após evidência de teste.
-
 [Ver issue #14](https://github.com/ehnb1-creator/OneHub/issues/14)
 
 ---
 
 ### RNF05 — Disponibilidade da plataforma
-
-**Tipo:** Requisito não funcional (meta de qualidade proposta para o MVP)
 
 ### Descrição verificável
 O OneHub deve alcançar **disponibilidade mensal mínima de 99,5%** para acesso à aplicação web e consulta ao catálogo.
@@ -102,15 +86,11 @@ O OneHub deve alcançar **disponibilidade mensal mínima de 99,5%** para acesso 
 
 **Requisitos funcionais relacionados:** RF02, RF06.
 
-> **Situação:** os parâmetros quantitativos são metas propostas na especificação acadêmica e precisam ser aprovados pela equipe e testados na infraestrutura real. Marcar os critérios apenas após evidência de teste.
-
 [Ver issue #15](https://github.com/ehnb1-creator/OneHub/issues/15)
 
 ---
 
 ### RNF07 — Acessibilidade
-
-**Tipo:** Requisito não funcional (meta de qualidade proposta para o MVP)
 
 ### Descrição verificável
 As páginas públicas e os formulários principais do OneHub devem garantir **contraste mínimo de 4,5:1 para texto comum**, navegação por teclado e uso com **zoom de 200%**.
@@ -124,15 +104,11 @@ As páginas públicas e os formulários principais do OneHub devem garantir **co
 
 **Requisitos funcionais relacionados:** RF01, RF06, RF07, RF08, RF09.
 
-> **Situação:** parâmetros quantitativos propostos; a equipe deve aprovar a meta e verificar se a hospedagem e o plano de serviços contratados permitem cumpri-la antes de considerar o RNF atendido.
-
 [Ver issue #17](https://github.com/ehnb1-creator/OneHub/issues/17)
 
 ---
 
 ### RNF08 — Compatibilidade entre navegadores
-
-**Tipo:** Requisito não funcional (meta de qualidade proposta para o MVP)
 
 ### Descrição verificável
 Os fluxos essenciais do OneHub devem funcionar nas **duas versões estáveis mais recentes** de Chrome, Firefox e Edge para desktop, e nas versões selecionadas de Chrome para Android e Safari para iOS.
@@ -146,15 +122,11 @@ Os fluxos essenciais do OneHub devem funcionar nas **duas versões estáveis mai
 
 **Requisitos funcionais relacionados:** RF01, RF02, RF06, RF07, RF08, RF09.
 
-> **Situação:** parâmetros quantitativos propostos; a equipe deve aprovar a meta e verificar se a hospedagem e o plano de serviços contratados permitem cumpri-la antes de considerar o RNF atendido.
-
 [Ver issue #18](https://github.com/ehnb1-creator/OneHub/issues/18)
 
 ---
 
 ### RNF09 — Armazenamento e otimização de imagens
-
-**Tipo:** Requisito não funcional (meta de qualidade proposta para o MVP)
 
 ### Descrição verificável
 O envio de imagens de produtos deve aceitar apenas **JPEG, PNG ou WebP**, com tamanho máximo de **5 MB por arquivo**, e o catálogo deve utilizar miniaturas otimizadas de até **200 KB**.
@@ -168,15 +140,11 @@ O envio de imagens de produtos deve aceitar apenas **JPEG, PNG ou WebP**, com ta
 
 **Requisitos funcionais relacionados:** RF04, RF05, RF06, RF08.
 
-> **Situação:** parâmetros quantitativos propostos; a equipe deve aprovar a meta e verificar se a hospedagem e o plano de serviços contratados permitem cumpri-la antes de considerar o RNF atendido.
-
 [Ver issue #19](https://github.com/ehnb1-creator/OneHub/issues/19)
 
 ---
 
 ### RNF10 — Backup e recuperação dos dados
-
-**Tipo:** Requisito não funcional (meta de qualidade proposta para o MVP)
 
 ### Descrição verificável
 A solução deve executar **backup do banco de dados em intervalos máximos de 24 h**, com **RPO ≤ 24 h** e **RTO ≤ 4 h** para restauração dos dados.
@@ -190,8 +158,6 @@ A solução deve executar **backup do banco de dados em intervalos máximos de 2
 - [ ] Registrar logs de backup, procedimento, data, duração e resultado dos testes.
 
 **Requisitos funcionais relacionados:** RF03, RF04, RF10.
-
-> **Situação:** parâmetros quantitativos propostos; a equipe deve aprovar a meta e verificar se a hospedagem e o plano de serviços contratados permitem cumpri-la antes de considerar o RNF atendido.
 
 [Ver issue #20](https://github.com/ehnb1-creator/OneHub/issues/20)
 
