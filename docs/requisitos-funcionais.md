@@ -31,7 +31,3 @@ Os Requisitos Funcionais (RF) descrevem as funcionalidades que o sistema OneHub 
 - **RF08 — Pesquisa e filtragem:** a pesquisa deve considerar o nome do produto e a categoria selecionada, apresentando resultados compatíveis com os termos informados.
 - **RF09 — Lista de favoritos:** o usuário deve conseguir adicionar e remover produtos dos favoritos, e a lista deve permanecer associada à sua conta.
 - **RF10 — Contato com vendedor:** a página do produto ou da loja deve apresentar os dados de contato cadastrados pelo vendedor e permitir iniciar o contato pelo canal informado.
-
-## 4. Observações
-
-As prioridades representam uma proposta inicial para o escopo do OneHub e podem ser ajustadas pelo grupo durante a validação dos requisitos.
